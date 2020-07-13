@@ -2,10 +2,10 @@
 
 Lista av utmaningar efter kategori.
 
-## [Webbsidor](https://github.com/rickardlofberg/hackerutmaning/wiki/_new#Webbsidor)
-- [start.html](https://github.com/rickardlofberg/hackerutmaning/wiki/_new#starthtml)
-- [hemligsida.html](https://github.com/rickardlofberg/hackerutmaning/wiki/_new#hemligsidahtml)
-- [unicode.html](https://github.com/rickardlofberg/hackerutmaning/wiki/_new#unicodehtml)
+## Webbsidor 
+- [start.html](https://github.com/rickardlofberg/hackerutmaning/wiki/Utmaningar#starthtml)
+- [hemligsida.html](https://github.com/rickardlofberg/hackerutmaning/wiki/Utmaningar#hemligsidahtml)
+- [unicode.html](https://github.com/rickardlofberg/hackerutmaning/wiki/Utmaningar#unicodehtml)
 
 
 # Webbsidor
