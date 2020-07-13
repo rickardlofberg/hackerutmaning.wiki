@@ -5,7 +5,13 @@ Lista av utmaningar efter kategori.
 ## Webbsidor 
 - [start.html](https://github.com/rickardlofberg/hackerutmaning/wiki/Utmaningar#starthtml)
 - [hemligsida.html](https://github.com/rickardlofberg/hackerutmaning/wiki/Utmaningar#hemligsidahtml)
+## Kodsystem
 - [unicode.html](https://github.com/rickardlofberg/hackerutmaning/wiki/Utmaningar#unicodehtml)
+- [morse.html](https://github.com/rickardlofberg/hackerutmaning/wiki/Utmaningar#morsehtml)
+## Kryptografi
+- [rovare.html](https://github.com/rickardlofberg/hackerutmaning/wiki/Utmaningar#rovarehtml)
+- [caesar.html](https://github.com/rickardlofberg/hackerutmaning/wiki/Utmaningar#caesarhtml)
+
 
 
 # Webbsidor
@@ -26,7 +32,7 @@ Förstå att i en webbläsare är det möjligt att ändra en webbadress direkt.
 
 ### Anpassa
 
-Välj vilken nästa sida i utmaningen ska vara, ändra `/hemligsida.html` i start.html till den sida du vill använda.
+Välj vilken nästa sida i utmaningen ska vara, ändra `/hemligsida.html` till den sida du vill använda.
 
 ## hemligsida.html
 
@@ -40,7 +46,7 @@ I webbläsaren högerklicka någonstans på webbsidan, tryck sedan "Visa källko
 
 ### Anpassa
 
-I `hemligsida.html` ändra det som står i kommentaren `<!-- Gå till sidan: [skriv in sidan med nästa utmaning] -->`. Antingen kan du skriva in nästa sida där eller hitta på en egen gåta.
+Ändra det som står i kommentaren `<!-- Gå till sidan: [skriv in sidan med nästa utmaning] -->`. Antingen kan du skriva in nästa sida där eller hitta på en egen gåta.
 
 ## unicode.html
 
@@ -54,30 +60,40 @@ Genom att översätta de nummer som finns i utmaningen till tecken så hittar de
 
 ### Anpassa 
 
-Gå till [https://cryptii.com/pipes/decimal-text](https://cryptii.com/pipes/decimal-text) och skriv in det meddelande du vill omvandla till nummer. I unicode.html ändra `[Skriv in Unicode nummer att översätta här]` genom att ta de nummer du fick från hemsidan.
+Gå till [https://cryptii.com/pipes/decimal-text](https://cryptii.com/pipes/decimal-text) och skriv in det meddelande du vill omvandla till nummer. Ändra `[Skriv in Unicode nummer att översätta här]` genom att ta de nummer du fick från hemsidan.
 
 
 
-## mall för sida
+## morse.html
 
+[Morse](https://sv.wikipedia.org/wiki/Morsealfabetet) är ett sätt att representera tecken med unika kombinationer av långa och korta signaler. Det går att hitta den svenska versionen av det på [morsealfabetet.se](https://morsealfabetet.se/). 
 
-### Koncept
-
-
-### Utmaning
-
-## mall för sida
-
-
-### Koncept
-
+Signalerna i detta fallet representeras som linjer (HTML: `&#65112;`) och punkter (HTML: `&#183;`) och måste avkodas för att få fram meddelandet.
 
 ### Utmaning
 
-## mall för sida
+Genom att avkoda morse till vanliga tecken får man lösningen.
 
+### Anpassa
 
-### Koncept
+För att anpassa utmaningen behöver du först komma på vilket meddelande du vill gömma. Sedan översätter du det till morse och skriver in punkter och linjer med ovan HTML.
 
+## rovare.html
 
-### Utmaning
+[Rövarspråk](https://sv.wikipedia.org/wiki/R%C3%B6varspr%C3%A5ket) är ett kodspråk som populariserades av Astrid Lindgren.
+
+För att koda vanligt språk till rövarspråket så ersätter du varje konsonant med samma konsonant två gånger och ett o emellan.
+
+### Anpassa
+
+För att anpassa utmaningen kan du gå till [rövarspråket.se](http://www.rövarspråket.se/) och skriva in din ledtråd för att sedan få det i rövarspråket vilket du kan klistra in på sidan.
+
+## caesar.html
+
+[Caesarchiffer](https://sv.wikipedia.org/wiki/Caesarchiffer) är en klassisk chiffer för att gömma ett meddelande. I denna utmaningen har skiftvärde 1 använts. Det betyder att a blir b, b blir c, osv.. 
+
+### Anpassa
+
+För att skapa din egna chiffer gå till [cryptii.com](https://cryptii.com/pipes/caesar-cipher) och skriv in meddelandet, justera "shift"-rvärdet (till 1) eller ett annat värde om du vill göra det svårare. Anpassa också alfabetet om du vill, tänk på att den sista bokstaven i alfabetet skiftar till den första i alfabetet.
+
+På sidan står det skrivet vilket alfabet som har använts för chiffern, om du använder ett annat alfabet än det som finns på sidan behöver du uppdatera det också.
